@@ -1,0 +1,4 @@
+Split,Start,End,Trading days,Years
+Train,2005-01-03,2020-02-14,3651,15.1
+Validation,2020-02-18,2023-06-05,783,3.3
+Holdout,2023-06-06,2026-09-18,783,3.3

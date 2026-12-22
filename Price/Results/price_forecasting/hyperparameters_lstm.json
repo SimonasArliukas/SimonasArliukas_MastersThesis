@@ -1,0 +1,13 @@
+{
+  "hp": {
+    "hidden_dim": 16,
+    "num_layers": 1,
+    "dropout": 0.3,
+    "lr": 0.001,
+    "epochs": 5,
+    "batch_size": 64,
+    "weight_decay": 0.01,
+    "lambda_var": 0.1
+  },
+  "score": 0.03386
+}

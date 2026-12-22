@@ -1,0 +1,22 @@
+{
+  "hp": {
+    "hidden_dim": 32,
+    "num_layers": 2,
+    "nhead": 1,
+    "dropout": 0.2,
+    "lr": 0.002,
+    "weight_decay": 0.0001,
+    "forecaster_epochs": 20,
+    "loss_type": "qlike"
+  },
+  "val_score": 0.84261,
+  "score": "region-balanced val QLIKE / anchor-only QLIKE, seed-averaged forecast",
+  "tune_seeds": [
+    0,
+    1,
+    2
+  ],
+  "tuned_on_region": "all",
+  "anchor_mode": "ewma",
+  "use_sign": true
+}
